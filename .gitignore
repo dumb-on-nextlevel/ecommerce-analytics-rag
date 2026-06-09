@@ -1,0 +1,5 @@
+.venv/
+.cache/
+.matplotlib/
+__pycache__/
+chroma_review_db/
